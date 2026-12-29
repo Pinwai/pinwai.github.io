@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <style>
+    circle { fill: #28251f }
+    path { fill: #f7f4ec }
+    @media (prefers-color-scheme:dark) {
+      circle { fill: #f6f2e9 }
+      path { fill: #151513 }
+    }
+  </style>
+  <circle cx="20" cy="20" r="19"/>
+  <path fill-rule="evenodd" d="M13 10h8a7 7 0 0 1 0 14h-4v6h-4zm4 4v6h4a3 3 0 0 0 0-6z"/>
+</svg>

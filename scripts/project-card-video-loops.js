@@ -186,6 +186,7 @@
   };
 
   const initLoops = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const cards = Array.from(document.querySelectorAll("[data-project-card]")).filter(
       (card) => card.querySelector("[data-autoplay-loop-video], [data-youtube-loop-frame]"),
     );

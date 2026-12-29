@@ -172,6 +172,7 @@ function mountHomeGrain(canvas, options = {}) {
 }
 
 function initHomeGrain(options = {}) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const force = Boolean(options.force);
   if (!force && document.documentElement.classList.contains("paper-grain-ready")) return;
 
